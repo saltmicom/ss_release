@@ -1,9 +1,10 @@
-# Skills Shop Releases
+# Saltmi Releases
 
-Release downloads for Skills Shop. The first supported platform is Apple Silicon Mac.
+Official desktop release downloads for [Saltmi](https://saltmi.com/) — Everyday essentials for AI agents (macOS Apple Silicon and Windows x64).
 
 Test/prerelease builds are candidates; they are not Developer ID/notarization-approved stable releases.
 
+- [Website](https://saltmi.com/)
 - [Downloads](https://github.com/saltmicom/ss_release/releases)
 - [Privacy and data deletion requests](PRIVACY.md)
 - [Report a product issue](https://github.com/saltmicom/ss_release/issues)
