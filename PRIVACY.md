@@ -1,8 +1,8 @@
-# Skills Shop Privacy Policy
+# Saltmi Privacy Policy
 
-Last updated: October 26, 2026
+Last updated: December 23, 2026
 
-This notice explains how Skills Shop handles your data. Available features depend on your app version and account access.
+This notice explains how Saltmi (formerly Skills Shop) handles your data. Available features depend on your app version and account access.
 
 ## On your Mac
 
@@ -20,11 +20,21 @@ Older versions ask you to confirm file uploads. In versions with Pro automatic b
 
 If you configure Git backup, your chosen Git provider also handles that data.
 
+When you choose a skill and an installation tool on the website, we use a temporary request to pass that selection to the desktop app and confirm its progress. It contains the public skill and version, chosen tool, and a random secret, without your account or local files. Your browser remembers a successful app acknowledgement so later selections can open it directly. Access expires after 30 minutes; expired records are removed in batches as new requests arrive.
+
+## Subscriptions and website sign-in
+
+When you sign in on the website to purchase or manage Pro, Supabase verifies the same Google account used by the app. The website keeps the sign-in session in that browser tab's session storage. Signing out removes that tab's stored credentials. The website does not receive the app's stored login tokens.
+
+Creem processes Pro subscriptions as merchant of record, including payment details, billing information and receipts. Saltmi stores the account relationship, checkout and subscription references, payment status, refund records and paid access dates needed to provide Pro and resolve payment problems. It does not store your full card number. Creem handles payment data under its own privacy terms. Payment records are separate from optional product usage statistics.
+
+For billing data questions or deletion requests, contact the address below. Some transaction records may need to be retained to meet applicable accounting or legal requirements. A deletion request does not itself cancel a subscription. Cancel renewal through subscription management as well.
+
 ## Optional usage statistics
 
-In versions that offer usage statistics, they are off by default. If you enable them, PostHog receives basic app actions, outcomes, timings, app and operating system versions, and a random installation identifier. These statistics are not linked to your signed-in account. They exclude skill contents, names, file paths, search terms, credentials and screen recordings.
+In versions configured for usage statistics, they are on by default and can be turned off in Settings. PostHog in the United States receives startup events, counts of skills added to your library and installations into target directories, app versions and operating system types, plus event timestamps and random identifiers needed for daily counting and delivery deduplication. These counts describe completed work, including retained successes in a partially failed batch; they are not unique skill or user counts. Collection follows your setting when each native work unit returns and forms its summary. The device identifier changes each UTC day when the app is next opened; there is no persistent installation or session identifier. The statistics collector does not scan or read your local files, and is not linked to your signed-in account. Its reports exclude page visits, other feature actions, skill contents, names, IDs, file paths, search terms, credentials and screen recordings. Like other network services, PostHog receives connection information such as your IP address. Daily identifiers do not guarantee complete anonymity. You can turn sharing off at any time in Settings.
 
-Turning statistics off stops collection and removes the local identifier. It does not erase data already received by the service.
+Turning statistics off stops collection, cancels pending requests, discards queued events and removes the local daily identifier. It does not erase data already received by the service.
 
 ## Retention and deletion
 
